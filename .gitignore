@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local files
+.claude/settings.local.json
+.remember/
+
+# Environment / secrets
+.env
+.env.*
