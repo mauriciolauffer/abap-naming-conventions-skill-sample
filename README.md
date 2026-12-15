@@ -1,0 +1,1 @@
+# abap-naming-conventions-skill-sample
